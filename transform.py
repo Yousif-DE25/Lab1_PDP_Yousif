@@ -1,5 +1,6 @@
 import pandas as pd
 
+# Transformationsfunktion som tar en DataFrame och returnerar två DataFrames
 def transform_data(df):
     df["name"] = df["name"].str.strip()
     df["currency"] = df["currency"].str.strip()

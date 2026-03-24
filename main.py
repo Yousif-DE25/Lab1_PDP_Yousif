@@ -2,6 +2,7 @@ from ingest import load_data
 from transform import transform_data
 import pandas as pd
 
+# Huvudfilen som kör hela processen: inläsning, transformation och analys.
 df = load_data()
 
 df_valid, df_rejected = transform_data(df)
