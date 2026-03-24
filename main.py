@@ -8,11 +8,12 @@ df_valid, df_rejected = transform_data(df)
 
 # Analys och sammanfattning
 summary = {
-    "average_price": df_valid["price"].mean(),
-    "median_price": df_valid["price"].median(),
-    "total_products": len(df_valid),
-    "missing_price_count": df["price"].isna().sum()
+    "Snittpris": df["price"].mean(),
+    "Medianpris": df["price"].median(),
+    "Antal_produkter": len(df),
+    "Antal_saknat_pris": df["price"].isna().sum()
 }
+
 
 summary_df = pd.DataFrame([summary])
 summary_df.to_csv("analytics_summary.csv", index=False)
